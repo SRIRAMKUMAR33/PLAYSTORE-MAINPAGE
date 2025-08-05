@@ -1,0 +1,174 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+}
+
+.top-banner {
+  background: #ebebf6;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 2px solid red;
+}
+
+.top-banner h1 {
+  font-size: 32px;
+  color: #000;
+  margin: 0;
+}
+
+.top-banner span {
+  color: red;
+}
+
+.ad-icon {
+  width: 50px;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+.browser-bar {
+  height: 10px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  color: white;
+  margin-left: 0px;
+}
+
+.circle {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+
+.red { background: red; width: 35px; }
+.black { background: black; width: 35px }
+.green { background: green; width: 35px}
+
+.url-bar {
+  flex: 1;
+  height: 30px;
+  background: #190909;
+  margin: 0 20px;
+  border-radius: 8px;
+}
+
+.adblock-mini-icon {
+  width: 30px;
+}
+
+.main-container {
+  display: flex;
+}
+
+.sidebar {
+  width: 200px;
+  padding: 20px;
+  border-right: 1px solid #ddd;
+  height: 100vh;
+}
+
+.sidebar .logo {
+  font-weight: bold;
+  color: red;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+.sign-in {
+  background: none;
+  border: 1px solid #0a58ca;
+  color: #0a58ca;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+}
+
+.content h2 {
+  margin-bottom: 20px;
+}
+
+.game-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+
+.game {
+  width: 150px;
+  text-align: center;
+  transition: transform 1s ease;
+}
+  .game:hover{
+    transform: scale(1.05);
+  }
+.game img {
+  width: 100%;
+  border-radius: 8px;
+}
+.search{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+.ytSearchboxComponentInput {
+  padding: 10px;
+  width: 300px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.ytSearchboxComponentInput:focus {
+  border-color: #007BFF;
+  outline: none;
+}
+.adblock-mini-icon{
+width: 50px;
+}
+.ad-icon{
+  width: 300px;
+
+}
+.scroll{
+  scroll-behavior: smooth;
+}
+.navi{
+  margin-left:1050px;
+  gap: 60px;
+  /* margin-bottom: 10px; */
+}
+.back{
+  background: url(./image\ copy\ 28.png);
+  color: white;
+  padding: 100px 50px;
+  text-align: center;
+  position: relative;
+}
+.top-banner{
+  background: url(./image\ copy\ 28.png);
+  color: white;
+  padding: 100px 50px;
+  text-align: center;
+  position: relative;
+}
+
